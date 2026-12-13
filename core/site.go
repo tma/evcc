@@ -727,7 +727,7 @@ func (site *Site) collectMeters(key string, meters []config.Device[api.Meter]) m
 			Icon:  props.Icon,
 		}
 		if d, ok := dev.(config.ConfigurableDevice[api.Meter]); ok {
-			mm[i].ID = d.ID()
+			res.values[i].ID = d.ID()
 		}
 
 		// disabled at runtime, skipped until restart
